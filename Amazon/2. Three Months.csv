@@ -30,7 +30,7 @@ MEDIUM,Evaluate Division,58.4,0.006480406854853255,https://leetcode.com/problems
 MEDIUM,Separate Black and White Balls,58.3,0.006391080651701376,https://leetcode.com/problems/separate-black-and-white-balls,"Two Pointers, String, Greedy"
 MEDIUM,Longest Consecutive Sequence,57.8,0.00473230742524588,https://leetcode.com/problems/longest-consecutive-sequence,"Array, Hash Table, Union-Find"
 MEDIUM,House Robber,57.5,0.005382707737328911,https://leetcode.com/problems/house-robber,"Array, Dynamic Programming"
-MEDIUM,Longest Palindromic Substring,56.7,0.003911652753923453,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
+✓MEDIUM,Longest Palindromic Substring,56.7,0.003911652753923453,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
 MEDIUM,Course Schedule,55.2,0.0052659625107236785,https://leetcode.com/problems/course-schedule,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"
 EASY,Move Zeroes,55.1,0.006462073475308492,https://leetcode.com/problems/move-zeroes,"Array, Two Pointers"
 MEDIUM,Longest Repeating Character Replacement,54.5,0.006111116333907877,https://leetcode.com/problems/longest-repeating-character-replacement,"Hash Table, String, Sliding Window"
