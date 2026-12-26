@@ -10,7 +10,7 @@ HARD,Find Median from Data Stream,80.1,0.005530270989529026,https://leetcode.com
 MEDIUM,Rotting Oranges,79.5,0.005980769012362997,https://leetcode.com/problems/rotting-oranges,"Array, Breadth-First Search, Matrix"
 ✔EASY,Valid Parentheses,76.2,0.004556223721511119,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
 HARD,Trapping Rain Water,72.8,0.006865047816646955,https://leetcode.com/problems/trapping-rain-water,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack"
-MEDIUM,Lowest Common Ancestor of a Binary Tree,71.7,0.007050019449017886,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor"
+✔MEDIUM,Lowest Common Ancestor of a Binary Tree,71.7,0.007050019449017886,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor"
 MEDIUM,Meeting Rooms II,71.5,0.005290898999770755,https://leetcode.com/problems/meeting-rooms-ii,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum"
 MEDIUM,Course Schedule,71.5,0.0052659625107236785,https://leetcode.com/problems/course-schedule,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"
 MEDIUM,Number of Islands,71.3,0.006555221639454909,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
