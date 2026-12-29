@@ -50,7 +50,7 @@ HARD,Median of Two Sorted Arrays,41.6,0.004798494421374134,https://leetcode.com/
 HARD,Smallest Range Covering Elements from K Lists,41.6,0.007049944613531506,https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists,"Array, Hash Table, Greedy, Sliding Window, Sorting, Heap (Priority Queue)"
 EASY,Contains Duplicate,41.4,0.006490051093978889,https://leetcode.com/problems/contains-duplicate,"Array, Hash Table, Sorting"
 MEDIUM,Longest Increasing Subsequence,39.8,0.00602546552941698,https://leetcode.com/problems/longest-increasing-subsequence,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence"
-MEDIUM,Maximum Product Subarray,35.3,0.0037418523742329605,https://leetcode.com/problems/maximum-product-subarray,"Array, Dynamic Programming"
+✔MEDIUM,Maximum Product Subarray,35.3,0.0037418523742329605,https://leetcode.com/problems/maximum-product-subarray,"Array, Dynamic Programming"
 MEDIUM,Single Number II,34.1,0.006829499553842067,https://leetcode.com/problems/single-number-ii,"Array, Bit Manipulation"
 MEDIUM,Minimize Array Sum Using Divisible Replacements,32.8,0.0032246357960457857,https://leetcode.com/problems/minimize-array-sum-using-divisible-replacements,"Array, Hash Table, Math, Greedy, Number Theory"
 MEDIUM,Longest Consecutive Sequence,32.4,0.00473230742524588,https://leetcode.com/problems/longest-consecutive-sequence,"Array, Hash Table, Union-Find"
