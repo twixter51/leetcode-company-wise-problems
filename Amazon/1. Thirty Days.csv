@@ -15,7 +15,7 @@ MEDIUM,Meeting Rooms II,71.5,0.005290898999770755,https://leetcode.com/problems/
 ✔MEDIUM,Course Schedule,71.5,0.0052659625107236785,https://leetcode.com/problems/course-schedule,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"
 ✔MEDIUM,Number of Islands,71.3,0.006555221639454909,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
 MEDIUM,Next Permutation,70.8,0.004666016579060057,https://leetcode.com/problems/next-permutation,"Array, Two Pointers"
-MEDIUM,Subarray Sum Equals K,70.7,0.0048554703229778525,https://leetcode.com/problems/subarray-sum-equals-k,"Array, Hash Table, Prefix Sum"
+✔MEDIUM,Subarray Sum Equals K,70.7,0.0048554703229778525,https://leetcode.com/problems/subarray-sum-equals-k,"Array, Hash Table, Prefix Sum"
 MEDIUM,Minimum Average Difference,67.0,0.005241127566854809,https://leetcode.com/problems/minimum-average-difference,"Array, Prefix Sum"
 MEDIUM,Maximum Subarray,65.3,0.005416352143965441,https://leetcode.com/problems/maximum-subarray,"Array, Divide and Conquer, Dynamic Programming"
 MEDIUM,"Pow(x, n)",61.1,0.003896793719113538,https://leetcode.com/problems/powx-n,"Math, Recursion"
